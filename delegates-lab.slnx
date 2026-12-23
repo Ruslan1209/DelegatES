@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DelegatesLab/DelegatesLab.csproj" />
+  <Project Path="Task1Calculator/Task1Calculator.csproj" />
+  <Project Path="Task2Filter/Task2Filter.csproj" />
+  <Project Path="Task3Notifications/Task3Notifications.csproj" />
+  <Project Path="Task4Pipeline/Task4Pipeline.csproj" />
+</Solution>
