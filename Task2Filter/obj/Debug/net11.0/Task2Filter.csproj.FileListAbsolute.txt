@@ -1,0 +1,16 @@
+C:\Users\User\Documents\Task2Filter\bin\Debug\net11.0\Task2Filter.exe
+C:\Users\User\Documents\Task2Filter\bin\Debug\net11.0\Task2Filter.deps.json
+C:\Users\User\Documents\Task2Filter\bin\Debug\net11.0\Task2Filter.runtimeconfig.json
+C:\Users\User\Documents\Task2Filter\bin\Debug\net11.0\Task2Filter.runtimeconfig.dev.json
+C:\Users\User\Documents\Task2Filter\bin\Debug\net11.0\Task2Filter.dll
+C:\Users\User\Documents\Task2Filter\bin\Debug\net11.0\Task2Filter.pdb
+C:\Users\User\Documents\Task2Filter\obj\Debug\net11.0\Task2Filter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Task2Filter\obj\Debug\net11.0\Task2Filter.AssemblyInfoInputs.cache
+C:\Users\User\Documents\Task2Filter\obj\Debug\net11.0\Task2Filter.AssemblyInfo.cs
+C:\Users\User\Documents\Task2Filter\obj\Debug\net11.0\Task2Filter.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Task2Filter\obj\Debug\net11.0\Task2Filter.dll
+C:\Users\User\Documents\Task2Filter\obj\Debug\net11.0\refint\Task2Filter.dll
+C:\Users\User\Documents\Task2Filter\obj\Debug\net11.0\Task2Filter.pdb
+C:\Users\User\Documents\Task2Filter\obj\Debug\net11.0\Task2Filter.genruntimeconfig.cache
+C:\Users\User\Documents\Task2Filter\obj\Debug\net11.0\ref\Task2Filter.dll
+C:\Users\User\Documents\Task2Filter\obj\Debug\net11.0\Task2Fil.67652CE3.Up2Date

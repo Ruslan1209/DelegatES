@@ -1,0 +1,16 @@
+C:\Users\User\Documents\Task1Calculator\bin\Debug\net11.0\Task1Calculator.exe
+C:\Users\User\Documents\Task1Calculator\bin\Debug\net11.0\Task1Calculator.deps.json
+C:\Users\User\Documents\Task1Calculator\bin\Debug\net11.0\Task1Calculator.runtimeconfig.json
+C:\Users\User\Documents\Task1Calculator\bin\Debug\net11.0\Task1Calculator.runtimeconfig.dev.json
+C:\Users\User\Documents\Task1Calculator\bin\Debug\net11.0\Task1Calculator.dll
+C:\Users\User\Documents\Task1Calculator\bin\Debug\net11.0\Task1Calculator.pdb
+C:\Users\User\Documents\Task1Calculator\obj\Debug\net11.0\Task1Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Task1Calculator\obj\Debug\net11.0\Task1Calculator.AssemblyInfoInputs.cache
+C:\Users\User\Documents\Task1Calculator\obj\Debug\net11.0\Task1Calculator.AssemblyInfo.cs
+C:\Users\User\Documents\Task1Calculator\obj\Debug\net11.0\Task1Calculator.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Task1Calculator\obj\Debug\net11.0\Task1Calculator.dll
+C:\Users\User\Documents\Task1Calculator\obj\Debug\net11.0\refint\Task1Calculator.dll
+C:\Users\User\Documents\Task1Calculator\obj\Debug\net11.0\Task1Calculator.pdb
+C:\Users\User\Documents\Task1Calculator\obj\Debug\net11.0\Task1Calculator.genruntimeconfig.cache
+C:\Users\User\Documents\Task1Calculator\obj\Debug\net11.0\ref\Task1Calculator.dll
+C:\Users\User\Documents\Task1Calculator\obj\Debug\net11.0\Task1Cal.466BE240.Up2Date
